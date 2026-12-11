@@ -1,0 +1,10 @@
+{
+  "name": "USP Match CS Sounds",
+  "description": "Звуки CS для USP Match с глушителем и без него.",
+  "mainScript": "usp_match_sounds.lua",
+  "version": "0.2.0",
+  "active": true,
+  "unloadOnError": false,
+  "safeMode": false,
+  "isPlugin": false
+}
